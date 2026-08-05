@@ -1,12 +1,16 @@
-Student Name: Indrakumar.M  
-Email: indrakumar2005@gmail.com  
-Team Number: 10  
-GitHub Username: INDRAKUMAR2005  
-Requirement Number: 15  
-Project Title: Learning-Streak-Productivity-Tracker  
-Repository URL: https://github.com/INDRAKUMAR2005/Second--PRD.git  
-Submission Time: August 5, 2026, 5:30 PM  
-Submission Status: Completed  
+NAME : Indrakumar.M  
+EMAIL: indrakumar2005@gmail.com  
+REPOSITORY URL: https://github.com/INDRAKUMAR2005/Second--PRD.git  
+ASSIGNED REQUIREMENT NUMBER: 15  
+PROJECT TITLE: Learning-Streak-Productivity-Tracker  
+REQUIRED FILES STATUS: Completed  
+HARD-CODED VALUES STATUS: Completed  
+RUNTIME INPUT STATUS: Completed  
+PROGRAM STATUS: Completed  
+OUTPUT STATUS: Completed  
+EXPLANATION STATUS: Completed  
+SUBMISSION TIME: August 5, 2026, 7 PM  
+FINAL STATUS: Completed  
 
 ---
 
