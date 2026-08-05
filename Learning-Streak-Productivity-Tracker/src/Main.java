@@ -22,50 +22,50 @@ public class Main {
                     learn = true;
                     practice = true;
                     homework = true;
-                    problems = 8;
-                    hours = 3.0;
+                    problems = 6;
+                    hours = 2.2;
                     break;
                 case 2:
-                    learn = true;
-                    practice = true;
-                    homework = true;
-                    problems = 6;
-                    hours = 2.5;
-                    break;
-                case 3:
-                    learn = true;
-                    practice = true;
-                    homework = true;
-                    problems = 7;
-                    hours = 3.5;
-                    break;
-                case 4:
-                    learn = true;
-                    practice = true;
-                    homework = false;
-                    problems = 4;
-                    hours = 1.5;
-                    break;
-                case 5:
                     learn = true;
                     practice = true;
                     homework = true;
                     problems = 5;
                     hours = 2.0;
                     break;
+                case 3:
+                    learn = true;
+                    practice = false;
+                    homework = false;
+                    problems = 3;
+                    hours = 1.0;
+                    break;
+                case 4:
+                    learn = false;
+                    practice = false;
+                    homework = false;
+                    problems = 0;
+                    hours = 0.0;
+                    break;
+                case 5:
+                    learn = true;
+                    practice = true;
+                    homework = true;
+                    problems = 7;
+                    hours = 2.5;
+                    break;
                 case 6:
                     learn = true;
                     practice = true;
-                    homework = true;
-                    problems = 9;
-                    hours = 4.0;
+                    homework = false;
+                    problems = 4;
+                    hours = 1.8;
                     break;
                 case 7:
-                    learn = true;
-                    practice = true;
-                    homework = true;
-                    problems = 8;
-                    hours = 3.0;
+                    learn = false;
+                    practice = false;
+                    homework = false;
+                    problems = 0;
+                    hours = 0.0;
                     break;
             }
 
