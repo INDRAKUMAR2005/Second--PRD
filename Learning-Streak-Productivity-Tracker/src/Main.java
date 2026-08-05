@@ -1,16 +1,5 @@
 public class Main {
     public static void main(String[] args) {
-        boolean learn = true;
-        boolean practice = true;
-        boolean homework = true;
-        int problems = 6;
-        double hours = 2.2;
-
-        if (problems < 0 || hours < 0.0) {
-            System.out.println("ERROR: Invalid input values. Problems solved and study hours cannot be negative.");
-            return;
-        }
-
         int fullyCompletedDays = 0;
         int partiallyCompletedDays = 0;
         int missedDays = 0;
@@ -19,6 +8,48 @@ public class Main {
         double totalHours = 0.0;
         int currentStreak = 0;
         int maxStreak = 0;
+
+        int day = 1;
+        while (day <= 7) {
+            boolean learn = false;
+            boolean practice = false;
+            boolean homework = false;
+            int problems = 0;
+            double hours = 0.0;
+
+            switch (day) {
+                case 1:
+                    break;
+            }
+
+            if (problems < 0 || hours < 0.0) {
+                System.out.println("ERROR: Invalid input values. Problems solved and study hours cannot be negative.");
+                return;
+            }
+
+            if (learn && practice && homework) {
+                fullyCompletedDays++;
+                currentStreak++;
+                if (currentStreak > maxStreak) {
+                    maxStreak = currentStreak;
+                }
+            } else {
+                currentStreak = 0;
+                if (learn || practice || homework) {
+                    partiallyCompletedDays++;
+                } else {
+                    missedDays++;
+                }
+            }
+
+            if (problems >= 5 && hours >= 2.0) {
+                productiveDays++;
+            }
+
+            totalProblems += problems;
+            totalHours += hours;
+            day++;
+        }
 
         double averageStudyHours = totalHours / 7.0;
         double completionPercentage = ((double) fullyCompletedDays / 7.0) * 100.0;
