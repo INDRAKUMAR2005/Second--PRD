@@ -19,6 +19,53 @@ public class Main {
 
             switch (day) {
                 case 1:
+                    learn = true;
+                    practice = true;
+                    homework = true;
+                    problems = 8;
+                    hours = 3.0;
+                    break;
+                case 2:
+                    learn = true;
+                    practice = true;
+                    homework = true;
+                    problems = 6;
+                    hours = 2.5;
+                    break;
+                case 3:
+                    learn = true;
+                    practice = true;
+                    homework = true;
+                    problems = 7;
+                    hours = 3.5;
+                    break;
+                case 4:
+                    learn = true;
+                    practice = true;
+                    homework = false;
+                    problems = 4;
+                    hours = 1.5;
+                    break;
+                case 5:
+                    learn = true;
+                    practice = true;
+                    homework = true;
+                    problems = 5;
+                    hours = 2.0;
+                    break;
+                case 6:
+                    learn = true;
+                    practice = true;
+                    homework = true;
+                    problems = 9;
+                    hours = 4.0;
+                    break;
+                case 7:
+                    learn = true;
+                    practice = true;
+                    homework = true;
+                    problems = 8;
+                    hours = 3.0;
                     break;
             }
 
@@ -73,5 +120,23 @@ public class Main {
             consistencyCategory = "Poor";
             motivationMessage = "Start small. Completing just one activity a day builds the foundation.";
         }
+
+        String streakUnit = (maxStreak == 1) ? "Day" : "Days";
+
+        System.out.println("WEEKLY LEARNING PRODUCTIVITY REPORT\n");
+        System.out.println("Fully Completed Days: " + fullyCompletedDays);
+        System.out.println("Partially Completed Days: " + partiallyCompletedDays);
+        System.out.println("Missed Days: " + missedDays);
+        System.out.println("Productive Days: " + productiveDays);
+        System.out.println();
+        System.out.println("Total Problems Solved: " + totalProblems);
+        System.out.printf("Total Study Hours: %.1f\n", totalHours);
+        System.out.printf("Average Study Hours: %.2f\n", averageStudyHours);
+        System.out.printf("Completion Percentage: %.2f%%\n", completionPercentage);
+        System.out.println();
+        System.out.println("Longest Successful Streak: " + maxStreak + " " + streakUnit);
+        System.out.println();
+        System.out.println("Consistency Category: " + consistencyCategory);
+        System.out.println("Motivation Message:\n" + motivationMessage);
     }
 }
